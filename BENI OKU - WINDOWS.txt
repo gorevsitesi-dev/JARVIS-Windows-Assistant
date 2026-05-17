@@ -1,0 +1,22 @@
+J.A.R.V.I.S — WINDOWS KURULUM
+
+1) Python 3.10+ kurun.
+2) Bu klasörde setup.bat dosyasına çift tıklayın.
+3) Kurulum bitince run.bat ile başlatın.
+4) Gemini API anahtarınızı ilk açılış ekranına girin.
+
+Windows sürümünde çalışan ana özellikler:
+- Gemini ile yazılı/sesli sohbet
+- Tarayıcı açma ve Google arama
+- YouTube oynatma
+- Spotify araması açma
+- Sistem bilgisi
+- Ekran görüntüsü analizi
+- WhatsApp Web bağlantısı açma
+
+Devre dışı olanlar:
+- Apple Calendar
+- Apple Reminders
+- Apple Music otomasyonu
+
+Sorun yaşarsanız README_WINDOWS.md dosyasındaki notlara bakın.
